@@ -103,6 +103,62 @@ nav ul li a:hover {
 /* 「結婚式場のコンセプト」ページ ここまで↑ */
 
 /* 「プランのご案内」ページ ここから↓ */
+/* パンくず */
+.topic-path {
+  margin: 15px 0;
+  font-size: 0.9em;
+}
+.topic-path a {
+  text-decoration: none;
+}
+.topic-path a:hover {
+  text-decoration: underline;
+}
+
+/* ナビの現在地 */
+nav ul li.now a {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* プランレイアウト */
+.plan-lead {
+  margin: 10px 0 20px;
+}
+
+.plan-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.plan-box {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  width: calc(33.333% - 14px);
+}
+
+.plan-box h3 {
+  margin-top: 0;
+}
+
+.plan-box .price {
+  font-weight: bold;
+}
+
+.plan-box .btn a {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #6b4f2a;
+  color: #fff;
+  text-decoration: none;
+}
+
+.plan-box .btn a:hover {
+  opacity: 0.9;
+}
+
 /* table thead tr th {
 	background-color: #eee8cc;
 }
